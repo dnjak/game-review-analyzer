@@ -1,17 +1,19 @@
-# ITERATION_LOG.md
+iteration 1
+issue: some tag words not detected
+change: added more keywords
+result: tags show correctly
 
-## Iteration 1
-**Problem**: ui needed clearer messaging for empty input and short inputs
-**Prompt**: "please make empty input show a friendly message and treat very short input as neutral."
-**Result**: Fixed: empty input now shows a message and short input returns Neutral.
-**Status**: Fixed
+iteration 2
+issue: styling too plain
+change: added small css tweaks
+result: cleaner look
 
-## Iteration 2
-**Problem**: tags were too sparse for some phrases.
-**Prompt**: "add more tag keywords for performance and multiplayer."
-**Result**: partially improved — more keywords added to TAG_KEYWORDS in the JS.
-**Status**: partially working
+iteration 3
+issue: clear button didn’t hide results
+change: added hide
+result: works fine
 
-## Notes
-- keep each change small and test in the browser.
-- save versioned files (v1.html, v2.html) between iterations
+iteration 4
+issue: too many false positives
+change: trimmed keyword list
+result: more accurate

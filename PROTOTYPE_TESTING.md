@@ -1,20 +1,18 @@
-# PROTOTYPE_TESTING.md
+prototype test notes
 
-## Purpose
-Document results from generating initial prototypes with different AI tools and testing them in browser.
+claude version
+good basic logic
+sentiment works
+tags mostly works
+css messy
+skipping this version
 
-## Version Template
-## Version: [Tool Name]
-- ✅ Works:
-- ❌ Broken:
-- 💭 Observations:
+chatgpt version
+clean output
+simple code
+works on first try
+easy to edit
+using this one
 
----
-
-## Version: ChatGPT (example)
-- ✅ Works: Basic sentiment + tagging, UI loads locally, Ctrl+Enter analyzes
-- ❌ Broken: (none in this simple implementation)
-- 💭 Observations: Clean single-file demo; keyword lists are a limitation but acceptable for MVP
-
-## Decision
-I'm going with ChatGPT's generated version for iteration because it produced a single-file working demo that's easy to tweak.
+final pick
+chatgpt version because easiest to read and runs clean
